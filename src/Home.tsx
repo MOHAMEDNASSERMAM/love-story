@@ -5,10 +5,6 @@ import './Home.css';
 const Home: React.FC = () => {
   const navigate = useNavigate();
 
-  const handleLogout = () => {
-    navigate('/');
-  };
-
   return (
     <div className="home-container">
       <div className="confetti">
