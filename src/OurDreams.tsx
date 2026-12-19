@@ -8,7 +8,7 @@ const OurDreams: React.FC = () => {
   return (
     <div className="journey-page">
       <div className="background-overlay"></div>
-      
+
       <div className="card-container">
         <header className="meeting-header">
           <h1 className="main-title">رحلتنا</h1>
@@ -16,7 +16,7 @@ const OurDreams: React.FC = () => {
         </header>
 
         <section className="poetry-content">
-          <p className="verse">أَمِن ذِكرِ سَلمى إِذ نَأَت بِيَ دارُها</p>
+          <p className="verse">أَمِن ذِكرِ ياسمين إِذ نَأَت بِيَ دارُها</p>
           <p className="verse">وَشَطَّت بِيَ الظَعنـاءُ فَاِنهَلَّ مَدمَعي</p>
           <p className="author-tag">امرؤ القيس</p>
         </section>
@@ -27,7 +27,7 @@ const OurDreams: React.FC = () => {
             كانت حكاية حب بنكتبها<br />
             بأجمل إحساس في الدنيا...
           </p>
-          
+
           <div className="divider">
             <span className="heart-icon">❤️</span>
           </div>
